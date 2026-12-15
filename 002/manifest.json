@@ -4,63 +4,10 @@
  "bitrate": "128k",
  "channels": 1,
  "sample_rate": 44100,
- "source": "/downloads/audioJ/002.mp3",
+ "source": "/downloads/maraghi/J/002.mp3",
  "end_of_recitation": 8726.86,
  "watermark_found": false,
  "watermark_score": 0.146,
- "total_duration": 8719.629,
- "source_duration": 8719.62,
- "gap_audit": {
-  "filled": [
-   {
-    "from": 6402.59,
-    "to": 6422.65,
-    "speech": 15.3,
-    "words": 16
-   },
-   {
-    "from": 6959.41,
-    "to": 6965.65,
-    "speech": 4.44,
-    "words": 5
-   },
-   {
-    "from": 8146.65,
-    "to": 8149.31,
-    "speech": 0.72,
-    "words": 1
-   }
-  ],
-  "remaining": [
-   {
-    "from": 4212.03,
-    "to": 4214.61,
-    "speech": 1.39
-   }
-  ]
- },
- "s0": 7.24,
- "basmala_file": "002_000.mp3",
- "tail_cut": {
-  "from": 8730.42,
-  "to": 8726.86,
-  "seconds": -3.56,
-  "kind": "cut",
-  "text": "صدق الله العظيم"
- },
- "notes": {
-  "gap_audit": "16 gaps > 2.5 s found, 15 filled (37 words), 1 false gap at 4212.03-4214.61 (no new words after 3 rounds)",
-  "loop_fix": "3 loops re-transcribed; 1 remained and is a false positive (whisper splits ممن into من من at 8442.5-8456.1, 2:282)",
-  "sadaqa": "صدق الله العظيم present in the master after the last ayah; cut with the silence after it (tail_cut 8730.42 -> 8726.86)",
-  "basmala": "isti'adha before the basmala is not in any file; s0 = 6.220 = start of the basmala run",
-  "tail_gate": "last speech frame before the sadaqa phrase 8726.85 s vs last file end 8726.86 s = 0.01 s",
-  "round_trip": "286/286 boundaries OK (4 s window, 8 s fallback, read from the master)"
- },
- "silence_trim": {
-  "files": 1,
-  "trimmed_seconds": 1.02,
-  "total_duration": 8719.629
- },
  "ayahs": [
   {
    "ayah": 0,
@@ -1459,9 +1406,9 @@
   {
    "ayah": 199,
    "file": "002_199.mp3",
-   "start": 5569.325,
+   "start": 5574.65,
    "end": 5596.095,
-   "duration": 26.77
+   "duration": 21.445
   },
   {
    "ayah": 200,
@@ -2071,6 +2018,69 @@
    "start": 8666.745,
    "end": 8726.86,
    "duration": 60.115
+  }
+ ],
+ "total_duration": 8714.304,
+ "source_duration": 8719.62,
+ "gap_audit": {
+  "filled": [
+   {
+    "from": 6402.59,
+    "to": 6422.65,
+    "speech": 15.3,
+    "words": 16
+   },
+   {
+    "from": 6959.41,
+    "to": 6965.65,
+    "speech": 4.44,
+    "words": 5
+   },
+   {
+    "from": 8146.65,
+    "to": 8149.31,
+    "speech": 0.72,
+    "words": 1
+   }
+  ],
+  "remaining": [
+   {
+    "from": 4212.03,
+    "to": 4214.61,
+    "speech": 1.39
+   }
+  ]
+ },
+ "s0": 7.24,
+ "basmala_file": "002_000.mp3",
+ "tail_cut": {
+  "from": 8730.42,
+  "to": 8726.86,
+  "seconds": -3.56,
+  "kind": "cut",
+  "text": "صدق الله العظيم"
+ },
+ "notes": {
+  "gap_audit": "16 gaps > 2.5 s found, 15 filled (37 words), 1 false gap at 4212.03-4214.61 (no new words after 3 rounds)",
+  "loop_fix": "3 loops re-transcribed; 1 remained and is a false positive (whisper splits ممن into من من at 8442.5-8456.1, 2:282)",
+  "sadaqa": "صدق الله العظيم present in the master after the last ayah; cut with the silence after it (tail_cut 8730.42 -> 8726.86)",
+  "basmala": "isti'adha before the basmala is not in any file; s0 = 6.220 = start of the basmala run",
+  "tail_gate": "last speech frame before the sadaqa phrase 8726.85 s vs last file end 8726.86 s = 0.01 s",
+  "round_trip": "286/286 boundaries OK (4 s window, 8 s fallback, read from the master)"
+ },
+ "silence_trim": {
+  "files": 1,
+  "trimmed_seconds": 1.02,
+  "total_duration": 8719.629
+ },
+ "noise_removed": [
+  {
+   "file": "002_199.mp3",
+   "master_from": 5569.325,
+   "master_to": 5574.65,
+   "removed_s": 5.325,
+   "kind": "technical tone",
+   "detail": "sustained 512/538 Hz tone, no speech; verified by cross-correlation (no match anywhere in the surah) and by spectrum (94.6% of energy 500-2000 Hz, nothing above 4 kHz, steady envelope)"
   }
  ]
 }
